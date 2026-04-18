@@ -1,0 +1,180 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, Arial, sans-serif;
+  background:
+    radial-gradient(circle at 12% 12%, rgba(35, 183, 243, 0.24), transparent 24%),
+    radial-gradient(circle at 88% 14%, rgba(169, 59, 227, 0.24), transparent 28%),
+    radial-gradient(circle at 50% 0%, rgba(140, 55, 232, 0.14), transparent 26%),
+    linear-gradient(180deg, #eef3f6 0%, #d9e3f4 26%, #231245 100%);
+  color: #f5f7fb;
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+input,
+textarea {
+  width: 100%;
+  margin: 0.4rem 0;
+  padding: 0.9rem;
+  border-radius: 14px;
+  border: 1px solid #34446e;
+  background: rgba(12, 17, 34, 0.86);
+  color: #fff;
+}
+
+button {
+  border: 0;
+  border-radius: 12px;
+  padding: 0.85rem 1rem;
+  background: linear-gradient(135deg, #5a2bb8, #23b7f3);
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(35, 183, 243, 0.18);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.container {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 32px 20px 60px;
+}
+
+.hero {
+  margin-bottom: 18px;
+}
+
+.heroBrand {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  padding: 18px 28px 28px;
+  border-radius: 28px;
+  background: transparent;
+  border: 0;
+  backdrop-filter: none;
+  box-shadow: none;
+  overflow: visible;
+}
+
+.heroBrandClassic {
+  min-height: auto;
+  justify-content: flex-start;
+  text-align: left;
+  padding: 8px 0 18px;
+}
+
+.brandBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.brandLogo {
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.brandLogoWide {
+  width: 250px;
+}
+
+.brandTagline {
+  margin: 0;
+  color: #46346f;
+  font-size: 1.02rem;
+  font-weight: 500;
+  max-width: 420px;
+  line-height: 1.4;
+}
+
+.card {
+  background: rgba(18, 25, 51, 0.78);
+  border: 1px solid rgba(133, 153, 209, 0.18);
+  border-radius: 20px;
+  padding: 22px;
+  margin: 18px 0;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 20px 56px rgba(36, 18, 69, 0.18);
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.statusbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.statusbar span {
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #1a2444;
+  border: 1px solid #2b3a6f;
+  font-size: 12px;
+}
+
+.message {
+  margin-top: 16px;
+  color: #9ad1ff;
+}
+
+header p {
+  color: #b9c3e4;
+}
+
+.footer {
+  margin-top: 28px;
+  padding: 18px 22px;
+  text-align: center;
+  color: #d7def6;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 640px) {
+  .heroBrand {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .heroBrandClassic {
+    padding: 4px 0 14px;
+  }
+
+  .brandLogo {
+    width: 170px;
+  }
+
+  .brandLogoWide {
+    width: 190px;
+  }
+
+  .brandTagline {
+    font-size: 0.98rem;
+    max-width: 320px;
+  }
+}
